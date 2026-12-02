@@ -230,13 +230,13 @@ Exploring Unity and C# through small game development experiments, interactive s
 
 ### OVERVIEW
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=cikoo1309&show_icons=true&include_all_commits=true&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=D4D4D4&icon_color=FFFFFF&ring_color=FFFFFF" alt="GitHub Statistics" />
+<img width="85%" src="./profile-summary-card-output/monochrome/3-stats.svg" alt="GitHub Statistics" />
 
 <br/><br/>
 
 ### MOST USED LANGUAGES
 
-<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cikoo1309&layout=compact&langs_count=8&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=D4D4D4" alt="Top Languages" />
+<img width="85%" src="./profile-summary-card-output/monochrome/1-repos-per-language.svg" alt="Top Languages" />
 
 <br/><br/>
 
@@ -251,8 +251,6 @@ Exploring Unity and C# through small game development experiments, interactive s
 <img width="100%" src="https://github-profile-trophy.vercel.app/?username=cikoo1309&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10" alt="GitHub Trophies" />
 
 </div>
-
----
 
 <!-- ================= CONTRIBUTION SNAKE ================= -->
 
