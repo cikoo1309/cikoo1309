@@ -230,13 +230,13 @@ Exploring Unity and C# through small game development experiments, interactive s
 
 ### OVERVIEW
 
-<img width="85%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Statistics" />
+<img width="85%" src="./profile-summary-card-output/highcontrast/3-stats.svg" alt="GitHub Statistics" />
 
 <br/><br/>
 
 ### MOST USED LANGUAGES
 
-<img width="85%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages" />
+<img width="85%" src="./profile-summary-card-output/highcontrast/1-repos-per-language.svg" alt="Top Languages" />
 
 <br/><br/>
 
