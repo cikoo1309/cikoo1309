@@ -196,23 +196,19 @@ Exploring Unity and C# through small game development experiments, interactive s
 ## 05 / GITHUB ANALYTICS
 
 <div align="center">
-
+ 
 ### OVERVIEW
-
-<img width="85%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Statistics" />
-
+<img width="85%" src="./profile-summary-card-output/highcontrast/3-stats.svg" alt="GitHub Statistics" />
 <br/><br/>
 
 ### MOST USED LANGUAGES
 
-<img width="85%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages" />
-
+<img width="85%" src="./profile-summary-card-output/highcontrast/1-repos-per-language.svg" alt="Top Languages" />
 <br/><br/>
 
 ### CONTRIBUTION STREAK
 
 <img width="100%" src="https://streak-stats.demolab.com?user=cikoo1309&background=050505&border=333333&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
-
 <br/><br/>
 
 ### GITHUB TROPHIES
@@ -220,8 +216,6 @@ Exploring Unity and C# through small game development experiments, interactive s
 <img width="100%" src="https://github-profile-trophy.vercel.app/?username=cikoo1309&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10" alt="GitHub Trophies" />
 
 </div>
-
-<br/>
 
 <img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
