@@ -10,7 +10,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:111111,70:333333,100:000000&height=230&section=header&text=CIKO&fontSize=85&fontColor=FFFFFF&fontAlignY=38&desc=ONE-WINGED%20ANGEL&descSize=20&descAlignY=62&animation=twinkling" width="100%" alt="Ciko One-Winged Angel Header" />
+<img src="assets/hero-banner.svg" width="100%" alt="Ciko Hero Banner" />
+
+<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&lines=Junior+Web+Developer;Laravel+%26+PHP+Enthusiast;Frontend+%26+Backend+Explorer;Game+Development+Enthusiast;Always+Learning.+Always+Building." alt="Typing Animation" />
 
@@ -20,7 +22,9 @@
 
 </div>
 
----
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
 <!-- ================= SEPHIROTH HERO ================= -->
 
@@ -36,7 +40,9 @@
 
 </div>
 
----
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
 <!-- ================= ABOUT ME ================= -->
 
@@ -63,7 +69,9 @@ Outside web development, I also enjoy exploring game development, artificial int
 
 > "One step at a time. One line at a time. One creation at a time."
 
----
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
 <!-- ================= TECH STACK ================= -->
 
@@ -115,48 +123,21 @@ Outside web development, I also enjoy exploring game development, artificial int
 
 </div>
 
----
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
 <!-- ================= WHAT I BUILD ================= -->
 
 ## 03 / WHAT I BUILD
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
+  <img src="assets/what-i-build.svg" width="100%" alt="What I Build Animated Cards" />
+</div>
 
-### WEB DEVELOPMENT
+<br/>
 
-Building responsive and functional web applications using modern frontend and backend technologies.
-
-</td>
-<td width="50%" valign="top">
-
-### BACKEND ENGINEERING
-
-Exploring authentication, CRUD systems, database relationships, APIs, and application architecture.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### GAME DEVELOPMENT
-
-Experimenting with Unity and C# to explore interactive experiences and narrative-driven games.
-
-</td>
-<td width="50%" valign="top">
-
-### AI & TECHNOLOGY
-
-Exploring AI tools, local language models, automation, and intelligent application concepts.
-
-</td>
-</tr>
-</table>
-
----
+<img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
 <!-- ================= PROJECTS ================= -->
 
@@ -220,7 +201,9 @@ Exploring Unity and C# through small game development experiments, interactive s
 
 **Technologies:** `Unity` `C#`
 
----
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
 <!-- ================= GITHUB ANALYTICS ================= -->
 
@@ -230,13 +213,13 @@ Exploring Unity and C# through small game development experiments, interactive s
 
 ### OVERVIEW
 
-<img width="85%" src="./profile-summary-card-output/highcontrast/3-stats.svg" alt="GitHub Statistics" />
+<img width="85%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Statistics" />
 
 <br/><br/>
 
 ### MOST USED LANGUAGES
 
-<img width="85%" src="./profile-summary-card-output/highcontrast/1-repos-per-language.svg" alt="Top Languages" />
+<img width="85%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages" />
 
 <br/><br/>
 
@@ -252,17 +235,27 @@ Exploring Unity and C# through small game development experiments, interactive s
 
 </div>
 
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="Animated Divider" />
+
 <!-- ================= CONTRIBUTION SNAKE ================= -->
 
 ## 06 / CONTRIBUTION ACTIVITY
 
 <div align="center">
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=cikoo1309&bg_color=050505&color=D4D4D4&line=FFFFFF&point=FFFFFF&area=true&area_color=333333&hide_border=true" width="100%" alt="Activity Graph" />
+
+<br/><br/>
+
 <img src="https://raw.githubusercontent.com/cikoo1309/cikoo1309/output/github-contribution-grid-snake.svg" width="100%" alt="Monochrome Contribution Snake" />
 
 </div>
 
----
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
 <!-- ================= CONNECT ================= -->
 
