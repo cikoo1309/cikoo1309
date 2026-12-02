@@ -6,9 +6,13 @@
 ====================================================
 -->
 
-<!-- ================= HERO HEADER ================= -->
+<!-- ================= SEPHIROTH TOP BANNER (21:9) ================= -->
 
 <div align="center">
+
+<img src="assets/sephiroth-monochrome.gif" width="100%" alt="Sephiroth Monochrome 21:9 Banner" />
+
+<br/><br/>
 
 <img src="assets/hero-banner.svg" width="100%" alt="Ciko Hero Banner" />
 
@@ -19,24 +23,6 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=cikoo1309&label=PROFILE+VIEWS&color=171717&style=flat-square" alt="Profile Views" />
-
-</div>
-
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt="Animated Divider" />
-
-<!-- ================= SEPHIROTH HERO ================= -->
-
-<div align="center">
-
-# THE ONE-WINGED ANGEL
-
-<img src="assets/sephiroth-monochrome.gif" width="85%" alt="Sephiroth Monochrome GIF" />
-
-### ONE-WINGED ANGEL.
-
-<sub>A symbol of elegance, ambition, and individuality.</sub>
 
 </div>
 
