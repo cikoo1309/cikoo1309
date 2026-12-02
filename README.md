@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**cikoo1309/cikoo1309** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tech Stack
 
-Here are some ideas to get you started:
+### Frontend
+![My Skills](https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Backend
+![My Skills](https://skillicons.dev/icons?i=php,laravel)
+
+### Database
+![My Skills](https://skillicons.dev/icons?i=mysql,sqlite)
+
+### Tools
+![My Skills](https://skillicons.dev/icons?i=git,github,vscode,vite)
