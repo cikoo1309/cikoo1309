@@ -1,4 +1,3 @@
-
 <!--
 ====================================================
  CIKO — ONE-WINGED ANGEL
@@ -11,23 +10,13 @@
 
 <div align="center">
 
-<img
-src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:111111,70:333333,100:000000&height=230&section=header&text=CIKO&fontSize=85&fontColor=FFFFFF&fontAlignY=38&desc=ONE-WINGED%20ANGEL&descSize=20&descAlignY=62&animation=twinkling"
-width="100%"
-alt="Ciko One-Winged Angel Header"
-/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:111111,70:333333,100:000000&height=230&section=header&text=CIKO&fontSize=85&fontColor=FFFFFF&fontAlignY=38&desc=ONE-WINGED%20ANGEL&descSize=20&descAlignY=62&animation=twinkling" width="100%" alt="Ciko One-Winged Angel Header" />
 
-<img
-src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&lines=Junior+Web+Developer;Laravel+%26+PHP+Enthusiast;Frontend+%26+Backend+Explorer;Game+Development+Enthusiast;Always+Learning.+Always+Building."
-alt="Typing Animation"
-/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&lines=Junior+Web+Developer;Laravel+%26+PHP+Enthusiast;Frontend+%26+Backend+Explorer;Game+Development+Enthusiast;Always+Learning.+Always+Building." alt="Typing Animation" />
 
 <br/>
 
-<img
-src="https://komarev.com/ghpvc/?username=cikoo1309&label=PROFILE+VIEWS&color=171717&style=flat-square"
-alt="Profile Views"
-/>
+<img src="https://komarev.com/ghpvc/?username=cikoo1309&label=PROFILE+VIEWS&color=171717&style=flat-square" alt="Profile Views" />
 
 </div>
 
@@ -39,13 +28,7 @@ alt="Profile Views"
 
 # THE ONE-WINGED ANGEL
 
-<!-- Upload your GIF to assets/sephiroth-monochrome.gif -->
-
-<img
-src="https://raw.githubusercontent.com/cikoo1309/cikoo1309/main/assets/sephiroth-monochrome.gif"
-width="85%"
-alt="Sephiroth Monochrome GIF"
-/>
+<img src="assets/sephiroth-monochrome.gif" width="85%" alt="Sephiroth Monochrome GIF" />
 
 ### ONE-WINGED ANGEL.
 
@@ -59,7 +42,7 @@ alt="Sephiroth Monochrome GIF"
 
 ## 01 / ABOUT ME
 
-<img align="right" width="130" src="https://capsule-render.vercel.app/api?type=transparent&height=130&text=CIKO&fontSize=35&fontColor=FFFFFF&fontAlign=50&fontAlignY=50"/>
+<img align="right" width="130" src="https://capsule-render.vercel.app/api?type=transparent&height=130&text=CIKO&fontSize=35&fontColor=FFFFFF&fontAlign=50&fontAlignY=50" />
 
 Hello! I'm **Ciko**, a software development student from Indonesia.
 
@@ -90,45 +73,45 @@ Outside web development, I also enjoy exploring game development, artificial int
 
 ### FRONTEND DEVELOPMENT
 
-<img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bootstrap-111111?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Alpine.js-111111?style=for-the-badge&logo=alpinedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Bootstrap-111111?style=for-the-badge&logo=bootstrap&logoColor=white" />
+<img src="https://img.shields.io/badge/Alpine.js-111111?style=for-the-badge&logo=alpinedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite&logoColor=white" />
 
 <br/>
 
 ### BACKEND DEVELOPMENT
 
-<img src="https://img.shields.io/badge/PHP-111111?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/Laravel-111111?style=for-the-badge&logo=laravel&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-111111?style=for-the-badge&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/Laravel-111111?style=for-the-badge&logo=laravel&logoColor=white" />
 
 <br/>
 
 ### DATABASE
 
-<img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=white" />
 
 <br/>
 
 ### GAME DEVELOPMENT & PROGRAMMING
 
-<img src="https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Unity-111111?style=for-the-badge&logo=unity&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/Unity-111111?style=for-the-badge&logo=unity&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white" />
 
 <br/>
 
 ### TOOLS & ENVIRONMENT
 
-<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white" />
 
 </div>
 
@@ -192,7 +175,7 @@ A web-based platform designed to manage English Club activities, members, attend
 <div align="center">
 
 <a href="https://english-club-community-production-t6qegg.laravel.cloud/">
-<img src="https://img.shields.io/badge/EXPLORE_LIVE_PROJECT-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000"/>
+<img src="https://img.shields.io/badge/EXPLORE_LIVE_PROJECT-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000" />
 </a>
 
 </div>
@@ -247,41 +230,25 @@ Exploring Unity and C# through small game development experiments, interactive s
 
 ### OVERVIEW
 
-<img
-width="100%"
-src="https://github-readme-stats.vercel.app/api?username=cikoo1309&show_icons=true&include_all_commits=true&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=D4D4D4&icon_color=FFFFFF&ring_color=FFFFFF"
-alt="GitHub Statistics"
-/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=cikoo1309&show_icons=true&include_all_commits=true&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=D4D4D4&icon_color=FFFFFF&ring_color=FFFFFF" alt="GitHub Statistics" />
 
 <br/><br/>
 
 ### MOST USED LANGUAGES
 
-<img
-width="75%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=cikoo1309&layout=compact&langs_count=8&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=D4D4D4"
-alt="Top Languages"
-/>
+<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cikoo1309&layout=compact&langs_count=8&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=D4D4D4" alt="Top Languages" />
 
 <br/><br/>
 
 ### CONTRIBUTION STREAK
 
-<img
-width="100%"
-src="https://streak-stats.demolab.com?user=cikoo1309&background=050505&border=333333&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF"
-alt="GitHub Streak"
-/>
+<img width="100%" src="https://streak-stats.demolab.com?user=cikoo1309&background=050505&border=333333&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 
 <br/><br/>
 
 ### GITHUB TROPHIES
 
-<img
-width="100%"
-src="https://github-profile-trophy.vercel.app/?username=cikoo1309&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10"
-alt="GitHub Trophies"
-/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=cikoo1309&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10" alt="GitHub Trophies" />
 
 </div>
 
@@ -293,11 +260,7 @@ alt="GitHub Trophies"
 
 <div align="center">
 
-<img
-src="https://raw.githubusercontent.com/cikoo1309/cikoo1309/output/github-contribution-grid-snake.svg"
-width="100%"
-alt="Monochrome Contribution Snake"
-/>
+<img src="https://raw.githubusercontent.com/cikoo1309/cikoo1309/output/github-contribution-grid-snake.svg" width="100%" alt="Monochrome Contribution Snake" />
 
 </div>
 
@@ -310,7 +273,7 @@ alt="Monochrome Contribution Snake"
 <div align="center">
 
 <a href="https://github.com/cikoo1309">
-<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
 </a>
 
 <br/><br/>
@@ -323,10 +286,6 @@ alt="Monochrome Contribution Snake"
 
 <br/><br/>
 
-<img
-src="https://capsule-render.vercel.app/api?type=waving&color=0:555555,50:171717,100:000000&height=120&section=footer&animation=twinkling"
-width="100%"
-alt="Monochrome Animated Footer"
-/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:555555,50:171717,100:000000&height=120&section=footer&animation=twinkling" width="100%" alt="Monochrome Animated Footer" />
 
 </div>
