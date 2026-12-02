@@ -130,8 +130,6 @@ A collection of projects, experiments, and applications I've worked on.
 
 </div>
 
-<br/>
-
 <img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
 <!-- ================= GITHUB ANALYTICS ================= -->
