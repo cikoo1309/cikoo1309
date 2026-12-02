@@ -225,10 +225,6 @@ Exploring Unity and C# through small game development experiments, interactive s
 
 <div align="center">
 
-<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Activity Graph" />
-
-<br/><br/>
-
 <img src="https://raw.githubusercontent.com/cikoo1309/cikoo1309/output/github-contribution-grid-snake.svg" width="100%" alt="Monochrome Contribution Snake" />
 
 </div>
