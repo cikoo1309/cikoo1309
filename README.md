@@ -57,6 +57,12 @@ Outside web development, I also enjoy exploring game development, artificial int
 
 <br/>
 
+<div align="center">
+  <img src="assets/about-terminal.svg" width="100%" alt="Ciko Terminal Status" />
+</div>
+
+<br/>
+
 <img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
 <!-- ================= TECH STACK ================= -->
@@ -131,61 +137,17 @@ Outside web development, I also enjoy exploring game development, artificial int
 
 A collection of projects, experiments, and applications I've worked on.
 
-### 001 — ENGLISH CLUB COMMUNITY
-
-**Community Management Platform**
-
-A web-based platform designed to manage English Club activities, members, attendance, announcements, and administrative operations.
-
-**Technologies:** `Laravel` `Tailwind CSS` `Alpine.js` `MySQL`
-
 <div align="center">
 
+<img src="assets/projects-showcase.svg" width="100%" alt="Selected Works Animated Cards" />
+
+<br/><br/>
+
 <a href="https://english-club-community-production-t6qegg.laravel.cloud/">
-<img src="https://img.shields.io/badge/EXPLORE_LIVE_PROJECT-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000" />
+  <img src="https://img.shields.io/badge/EXPLORE_LIVE_PROJECT_001-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000" alt="Explore English Club Community" />
 </a>
 
 </div>
-
----
-
-### 002 — EVENT MANAGEMENT SYSTEM
-
-**Event Registration & Attendance Platform**
-
-A multi-event management application with participant registration, QR-based identification, email notifications, and separate check-in/check-out functionality.
-
-**Technologies:** `Laravel` `PHP` `MySQL` `QR Code` `Laravel Mail`
-
----
-
-### 003 — PHARMACY MANAGEMENT SYSTEM
-
-**Pharmacy Operations Management**
-
-A Laravel-based pharmacy management project developed during an internship, focusing on pharmacy operations, role-based access, and data management.
-
-**Technologies:** `Laravel` `PHP` `MySQL` `Bootstrap` `DataTables`
-
----
-
-### 004 — DIGITAL GUESTBOOK SYSTEMS
-
-**School & Hotel Guestbook Applications**
-
-Exploring digital visitor registration systems for school and hotel environments, including visitor information, visit purposes, and administrative management.
-
-**Technologies:** `Laravel` `PHP` `MySQL` `JavaScript`
-
----
-
-### 005 — UNITY GAME DEVELOPMENT
-
-**Interactive Game Experiments**
-
-Exploring Unity and C# through small game development experiments, interactive storytelling, and narrative-driven concepts.
-
-**Technologies:** `Unity` `C#`
 
 <br/>
 
@@ -196,19 +158,23 @@ Exploring Unity and C# through small game development experiments, interactive s
 ## 05 / GITHUB ANALYTICS
 
 <div align="center">
- 
+
 ### OVERVIEW
-<img width="85%" src="./profile-summary-card-output/highcontrast/3-stats.svg" alt="GitHub Statistics" />
+
+<img width="85%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Statistics" />
+
 <br/><br/>
 
 ### MOST USED LANGUAGES
 
-<img width="85%" src="./profile-summary-card-output/highcontrast/1-repos-per-language.svg" alt="Top Languages" />
+<img width="85%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages" />
+
 <br/><br/>
 
 ### CONTRIBUTION STREAK
 
 <img width="100%" src="https://streak-stats.demolab.com?user=cikoo1309&background=050505&border=333333&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
+
 <br/><br/>
 
 ### GITHUB TROPHIES
@@ -216,6 +182,8 @@ Exploring Unity and C# through small game development experiments, interactive s
 <img width="100%" src="https://github-profile-trophy.vercel.app/?username=cikoo1309&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10" alt="GitHub Trophies" />
 
 </div>
+
+<br/>
 
 <img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
@@ -225,9 +193,15 @@ Exploring Unity and C# through small game development experiments, interactive s
 
 <div align="center">
 
+<img src="assets/activity-wave.svg" width="100%" alt="Contribution Pulse Wave" />
+
+<br/><br/>
+
 <img src="https://raw.githubusercontent.com/cikoo1309/cikoo1309/output/github-contribution-grid-snake.svg" width="100%" alt="Monochrome Contribution Snake" />
 
 </div>
+
+<br/>
 
 <img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
@@ -238,19 +212,11 @@ Exploring Unity and C# through small game development experiments, interactive s
 <div align="center">
 
 <a href="https://github.com/cikoo1309">
-<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
+  <img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" alt="GitHub Profile" />
 </a>
 
 <br/><br/>
 
-### THANK YOU FOR VISITING.
-
-# ONE-WINGED ANGEL.
-
-<sub>LEARN. BUILD. EVOLVE.</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:555555,50:171717,100:000000&height=120&section=footer&animation=twinkling" width="100%" alt="Monochrome Animated Footer" />
+<img src="assets/footer-wing.svg" width="100%" alt="One-Winged Angel Animated Footer" />
 
 </div>
