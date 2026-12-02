@@ -128,10 +128,6 @@ A collection of projects, experiments, and applications I've worked on.
 
 <br/><br/>
 
-<a href="https://english-club-community-production-t6qegg.laravel.cloud/">
-  <img src="https://img.shields.io/badge/EXPLORE_LIVE_PROJECT_001-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000" alt="Explore English Club Community" />
-</a>
-
 </div>
 
 <br/>
