@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" height="260">
+  <style>
+    .card {
+      fill: #0A0A0A;
+      stroke: #262626;
+      stroke-width: 1.5;
+    }
+    .c1 { animation: cardPulse 6s ease-in-out 0s infinite; }
+    .c2 { animation: cardPulse 6s ease-in-out 1.5s infinite; }
+    .c3 { animation: cardPulse 6s ease-in-out 3s infinite; }
+    .c4 { animation: cardPulse 6s ease-in-out 4.5s infinite; }
+
+    .dot { fill: #FFFFFF; animation: dotFade 3s ease-in-out infinite; }
+    .heading {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      fill: #FFFFFF;
+      letter-spacing: 2px;
+    }
+    .desc {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 13px;
+      fill: #A3A3A3;
+    }
+
+    @keyframes cardPulse {
+      0%, 100% { stroke: #222222; transform: translateY(0px); }
+      50% { stroke: #D4D4D4; transform: translateY(-3px); }
+    }
+    @keyframes dotFade {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  
+  <g>
+    <rect class="card c1" x="10" y="10" width="430" height="110" rx="10" />
+    <circle class="dot" cx="32" cy="36" r="4" />
+    <text x="48" y="41" class="heading">WEB DEVELOPMENT</text>
+    <text x="32" y="70" class="desc">Building responsive and functional web applications</text>
+    <text x="32" y="90" class="desc">using modern frontend and backend technologies.</text>
+  </g>
+
+  
+  <g>
+    <rect class="card c2" x="460" y="10" width="430" height="110" rx="10" />
+    <circle class="dot" cx="482" cy="36" r="4" />
+    <text x="498" y="41" class="heading">BACKEND ENGINEERING</text>
+    <text x="482" y="70" class="desc">Exploring authentication, CRUD systems, database</text>
+    <text x="482" y="90" class="desc">relationships, APIs, and clean architecture.</text>
+  </g>
+
+  
+  <g>
+    <rect class="card c3" x="10" y="140" width="430" height="110" rx="10" />
+    <circle class="dot" cx="32" cy="166" r="4" />
+    <text x="48" y="171" class="heading">GAME DEVELOPMENT</text>
+    <text x="32" y="200" class="desc">Experimenting with Unity and C# to craft interactive</text>
+    <text x="32" y="220" class="desc">experiences and narrative-driven games.</text>
+  </g>
+
+  
+  <g>
+    <rect class="card c4" x="460" y="140" width="430" height="110" rx="10" />
+    <circle class="dot" cx="482" cy="166" r="4" />
+    <text x="498" y="171" class="heading">AI &amp; TECHNOLOGY</text>
+    <text x="482" y="200" class="desc">Exploring AI tools, local language models,</text>
+    <text x="482" y="220" class="desc">automation, and intelligent app concepts.</text>
+  </g>
+</svg>

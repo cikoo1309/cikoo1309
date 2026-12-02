@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" height="260">
+  <style>
+    .bg { fill: #050505; }
+    .border { fill: none; stroke: #222222; stroke-width: 1.5; }
+    .title {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 64px;
+      font-weight: 800;
+      fill: #FFFFFF;
+      letter-spacing: 14px;
+      opacity: 0;
+      animation: fadeUp 1.2s ease-out forwards;
+    }
+    .subtitle {
+      font-family: 'Courier New', monospace;
+      font-size: 16px;
+      fill: #A3A3A3;
+      letter-spacing: 6px;
+      opacity: 0;
+      animation: fadeUp 1.2s ease-out 0.4s forwards;
+    }
+    .tagline {
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+      fill: #737373;
+      letter-spacing: 3px;
+      animation: breathe 4s ease-in-out infinite;
+    }
+    .orb {
+      fill: url(#glow);
+      animation: floatOrb 5s ease-in-out infinite;
+    }
+    .particle-1 { fill: #FFFFFF; animation: floatFade 4.5s ease-in-out infinite; }
+    .particle-2 { fill: #A3A3A3; animation: floatFade 6s ease-in-out 1.5s infinite; }
+    .particle-3 { fill: #FFFFFF; animation: floatFade 5s ease-in-out 2.5s infinite; }
+    .particle-4 { fill: #737373; animation: floatFade 7s ease-in-out 0.8s infinite; }
+
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(18px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    @keyframes floatOrb {
+      0%, 100% { transform: translateY(0px) scale(1); opacity: 0.35; }
+      50% { transform: translateY(-12px) scale(1.08); opacity: 0.65; }
+    }
+    @keyframes floatFade {
+      0% { transform: translateY(20px); opacity: 0; }
+      50% { opacity: 0.85; }
+      100% { transform: translateY(-35px); opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45" />
+      <stop offset="60%" stop-color="#525252" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect class="bg" width="900" height="260" rx="12" />
+  <rect class="border" x="1" y="1" width="898" height="258" rx="12" />
+
+  <circle class="orb" cx="450" cy="130" r="140" />
+
+  <circle class="particle-1" cx="220" cy="180" r="2" />
+  <circle class="particle-2" cx="680" cy="190" r="2.5" />
+  <circle class="particle-3" cx="340" cy="210" r="1.5" />
+  <circle class="particle-4" cx="580" cy="170" r="2" />
+
+  <text x="450" y="122" text-anchor="middle" class="title">CIKO</text>
+  <text x="450" y="162" text-anchor="middle" class="subtitle">ONE-WINGED ANGEL</text>
+  <text x="450" y="210" text-anchor="middle" class="tagline">LEARN . BUILD . EVOLVE</text>
+</svg>
