@@ -1,60 +1,53 @@
 
 <!--
-  CIKO — ONE-WINGED ANGEL
-  Personal GitHub Profile
-  Theme: Monochrome / Sephiroth Inspired
+====================================================
+ CIKO — ONE-WINGED ANGEL
+ GitHub Profile README
+ Theme: Black / White / Silver
+====================================================
 -->
 
-<!-- =========================================== -->
-<!--                  HERO HEADER                -->
-<!-- =========================================== -->
+<!-- ================= HERO HEADER ================= -->
 
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:171717,100:555555&height=220&section=header&text=CIKO&fontSize=80&fontColor=FFFFFF&fontAlignY=38&desc=ONE-WINGED%20ANGEL&descAlignY=62&descSize=20&animation=twinkling"
-  width="100%"
-  alt="Ciko monochrome animated header"
+src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:111111,70:333333,100:000000&height=230&section=header&text=CIKO&fontSize=85&fontColor=FFFFFF&fontAlignY=38&desc=ONE-WINGED%20ANGEL&descSize=20&descAlignY=62&animation=twinkling"
+width="100%"
+alt="Ciko One-Winged Angel Header"
 />
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&lines=Junior+Web+Developer;Laravel+%26+PHP+Enthusiast;Frontend+%26+Backend+Explorer;Game+Development+Enthusiast;Always+Learning.+Always+Building."
-  alt="Animated introduction"
+src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&lines=Junior+Web+Developer;Laravel+%26+PHP+Enthusiast;Frontend+%26+Backend+Explorer;Game+Development+Enthusiast;Always+Learning.+Always+Building."
+alt="Typing Animation"
 />
 
 <br/>
 
 <img
-  src="https://komarev.com/ghpvc/?username=cikoo1309&label=PROFILE+VIEWS&color=171717&style=flat-square"
-  alt="Profile views"
+src="https://komarev.com/ghpvc/?username=cikoo1309&label=PROFILE+VIEWS&color=171717&style=flat-square"
+alt="Profile Views"
 />
 
 </div>
 
 ---
 
-<!-- =========================================== -->
-<!--                 HERO CHARACTER               -->
-<!-- =========================================== -->
+<!-- ================= SEPHIROTH HERO ================= -->
 
 <div align="center">
 
 # THE ONE-WINGED ANGEL
 
-<!--
-  Upload your grayscale GIF to:
-  assets/sephiroth-monochrome.gif
--->
+<!-- Upload your GIF to assets/sephiroth-monochrome.gif -->
 
 <img
-  src="./assets/sephiroth-monochrome.gif"
-  width="78%"
-  alt="Sephiroth monochrome animated showcase"
+src="./assets/sephiroth-monochrome.gif"
+width="85%"
+alt="Sephiroth Monochrome GIF"
 />
 
-<br/>
-
-### "ONE-WINGED ANGEL."
+### ONE-WINGED ANGEL.
 
 <sub>A symbol of elegance, ambition, and individuality.</sub>
 
@@ -62,9 +55,7 @@
 
 ---
 
-<!-- =========================================== -->
-<!--                   ABOUT ME                  -->
-<!-- =========================================== -->
+<!-- ================= ABOUT ME ================= -->
 
 ## 01 / ABOUT ME
 
@@ -74,7 +65,7 @@ Hello! I'm **Ciko**, a software development student from Indonesia.
 
 I'm passionate about building digital products, exploring programming technologies, and transforming ideas into functional applications.
 
-My primary focus is web development, especially building backend systems and modern web applications using Laravel and PHP.
+My primary focus is web development, especially backend systems and modern web applications using Laravel and PHP.
 
 Outside web development, I also enjoy exploring game development, artificial intelligence, and other areas of technology.
 
@@ -91,9 +82,7 @@ Outside web development, I also enjoy exploring game development, artificial int
 
 ---
 
-<!-- =========================================== -->
-<!--                  TECH STACK                 -->
-<!-- =========================================== -->
+<!-- ================= TECH STACK ================= -->
 
 ## 02 / TECH ARSENAL
 
@@ -145,9 +134,7 @@ Outside web development, I also enjoy exploring game development, artificial int
 
 ---
 
-<!-- =========================================== -->
-<!--                 WHAT I BUILD                -->
-<!-- =========================================== -->
+<!-- ================= WHAT I BUILD ================= -->
 
 ## 03 / WHAT I BUILD
 
@@ -188,9 +175,7 @@ Exploring AI tools, local language models, automation, and intelligent applicati
 
 ---
 
-<!-- =========================================== -->
-<!--                PROJECT SHOWCASE             -->
-<!-- =========================================== -->
+<!-- ================= PROJECTS ================= -->
 
 ## 04 / SELECTED WORKS
 
@@ -202,9 +187,7 @@ A collection of projects, experiments, and applications I've worked on.
 
 A web-based platform designed to manage English Club activities, members, attendance, announcements, and administrative operations.
 
-**Technologies**
-
-`Laravel` `Tailwind CSS` `Alpine.js` `MySQL`
+**Technologies:** `Laravel` `Tailwind CSS` `Alpine.js` `MySQL`
 
 <div align="center">
 
@@ -222,11 +205,7 @@ A web-based platform designed to manage English Club activities, members, attend
 
 A multi-event management application with participant registration, QR-based identification, email notifications, and separate check-in/check-out functionality.
 
-**Technologies**
-
-`Laravel` `PHP` `MySQL` `QR Code` `Laravel Mail`
-
-**Focus:** Event operations, participant management, and attendance systems.
+**Technologies:** `Laravel` `PHP` `MySQL` `QR Code` `Laravel Mail`
 
 ---
 
@@ -236,11 +215,7 @@ A multi-event management application with participant registration, QR-based ide
 
 A Laravel-based pharmacy management project developed during an internship, focusing on pharmacy operations, role-based access, and data management.
 
-**Technologies**
-
-`Laravel` `PHP` `MySQL` `Bootstrap` `DataTables`
-
-**Focus:** Role management, CRUD operations, and database-driven applications.
+**Technologies:** `Laravel` `PHP` `MySQL` `Bootstrap` `DataTables`
 
 ---
 
@@ -250,11 +225,7 @@ A Laravel-based pharmacy management project developed during an internship, focu
 
 Exploring digital visitor registration systems for school and hotel environments, including visitor information, visit purposes, and administrative management.
 
-**Technologies**
-
-`Laravel` `PHP` `MySQL` `JavaScript`
-
-**Focus:** Visitor management and user-friendly registration workflows.
+**Technologies:** `Laravel` `PHP` `MySQL` `JavaScript`
 
 ---
 
@@ -264,17 +235,11 @@ Exploring digital visitor registration systems for school and hotel environments
 
 Exploring Unity and C# through small game development experiments, interactive storytelling, and narrative-driven concepts.
 
-**Technologies**
-
-`Unity` `C#`
-
-**Focus:** Game mechanics, interactive storytelling, and creative programming.
+**Technologies:** `Unity` `C#`
 
 ---
 
-<!-- =========================================== -->
-<!--                GITHUB STATISTICS           -->
-<!-- =========================================== -->
+<!-- ================= GITHUB ANALYTICS ================= -->
 
 ## 05 / GITHUB ANALYTICS
 
@@ -283,9 +248,9 @@ Exploring Unity and C# through small game development experiments, interactive s
 ### OVERVIEW
 
 <img
-  width="100%"
-  src="https://github-readme-stats.vercel.app/api?username=cikoo1309&show_icons=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=C0C0C0&icon_color=FFFFFF&ring_color=FFFFFF"
-  alt="GitHub Statistics"
+width="100%"
+src="https://github-readme-stats.vercel.app/api?username=cikoo1309&show_icons=true&include_all_commits=true&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=D4D4D4&icon_color=FFFFFF&ring_color=FFFFFF"
+alt="GitHub Statistics"
 />
 
 <br/><br/>
@@ -293,9 +258,9 @@ Exploring Unity and C# through small game development experiments, interactive s
 ### MOST USED LANGUAGES
 
 <img
-  width="75%"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=cikoo1309&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=C0C0C0"
-  alt="Top Languages"
+width="75%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=cikoo1309&layout=compact&langs_count=8&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=D4D4D4"
+alt="Top Languages"
 />
 
 <br/><br/>
@@ -303,9 +268,9 @@ Exploring Unity and C# through small game development experiments, interactive s
 ### CONTRIBUTION STREAK
 
 <img
-  width="100%"
-  src="https://streak-stats.demolab.com?user=cikoo1309&theme=dark&background=000000&border=333333&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=777777&currStreakNum=FFFFFF&sideNums=FFFFFF"
-  alt="GitHub Streak"
+width="100%"
+src="https://streak-stats.demolab.com?user=cikoo1309&background=050505&border=333333&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF"
+alt="GitHub Streak"
 />
 
 <br/><br/>
@@ -313,59 +278,55 @@ Exploring Unity and C# through small game development experiments, interactive s
 ### GITHUB TROPHIES
 
 <img
-  width="100%"
-  src="https://github-profile-trophy.vercel.app/?username=cikoo1309&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10"
-  alt="GitHub Trophies"
+width="100%"
+src="https://github-profile-trophy.vercel.app/?username=cikoo1309&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10"
+alt="GitHub Trophies"
 />
 
 </div>
 
 ---
 
-<!-- =========================================== -->
-<!--              CONTRIBUTION SNAKE             -->
-<!-- =========================================== -->
+<!-- ================= CONTRIBUTION SNAKE ================= -->
 
 ## 06 / CONTRIBUTION ACTIVITY
 
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/cikoo1309/cikoo1309/output/github-contribution-grid-snake.svg"
-  width="100%"
-  alt="Monochrome contribution snake animation"
+src="https://raw.githubusercontent.com/cikoo1309/cikoo1309/output/github-contribution-grid-snake.svg"
+width="100%"
+alt="Monochrome Contribution Snake"
 />
 
 </div>
 
 ---
 
-<!-- =========================================== -->
-<!--                 CONNECT                     -->
-<!-- =========================================== -->
+<!-- ================= CONNECT ================= -->
 
 ## 07 / CONNECT
 
 <div align="center">
 
 <a href="https://github.com/cikoo1309">
-<img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
 </a>
 
 <br/><br/>
 
 ### THANK YOU FOR VISITING.
 
-**ONE-WINGED ANGEL.**
+# ONE-WINGED ANGEL.
 
-<sub>Learn. Build. Evolve.</sub>
+<sub>LEARN. BUILD. EVOLVE.</sub>
 
 <br/><br/>
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:555555,50:171717,100:000000&height=120&section=footer&animation=twinkling"
-  width="100%"
-  alt="Animated monochrome footer"
+src="https://capsule-render.vercel.app/api?type=waving&color=0:555555,50:171717,100:000000&height=120&section=footer&animation=twinkling"
+width="100%"
+alt="Monochrome Animated Footer"
 />
 
 </div>
