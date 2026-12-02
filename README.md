@@ -34,28 +34,13 @@
 
 ## 01 / ABOUT ME
 
-<img align="right" width="130" src="https://capsule-render.vercel.app/api?type=transparent&height=130&text=CIKO&fontSize=35&fontColor=FFFFFF&fontAlign=50&fontAlignY=50" />
-
-Hello! I'm **Ciko**, a software development student from Indonesia.
-
-I'm passionate about building digital products, exploring programming technologies, and transforming ideas into functional applications.
-
-My primary focus is web development, especially backend systems and modern web applications using Laravel and PHP.
-
-Outside web development, I also enjoy exploring game development, artificial intelligence, and other areas of technology.
-
-- Currently focusing on Web Development.
-- Exploring Laravel and backend engineering.
-- Interested in modern frontend development.
-- Exploring Unity and C#.
-- Experimenting with AI tools and Python.
-- Continuously improving through practical projects.
-
-<br clear="right"/>
-
-> "One step at a time. One line at a time. One creation at a time."
+<div align="center">
+  <img src="assets/about-me.svg" width="100%" alt="About Ciko Animated Card" />
+</div>
 
 <br/>
+
+<img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
 <div align="center">
   <img src="assets/about-terminal.svg" width="100%" alt="Ciko Terminal Status" />
