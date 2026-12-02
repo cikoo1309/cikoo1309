@@ -230,13 +230,13 @@ Exploring Unity and C# through small game development experiments, interactive s
 
 ### OVERVIEW
 
-<img width="85%" src="./profile-summary-card-output/monochrome/3-stats.svg" alt="GitHub Statistics" />
+<img width="85%" src="./profile-summary-card-output/highcontrast/3-stats.svg" alt="GitHub Statistics" />
 
 <br/><br/>
 
 ### MOST USED LANGUAGES
 
-<img width="85%" src="./profile-summary-card-output/monochrome/1-repos-per-language.svg" alt="Top Languages" />
+<img width="85%" src="./profile-summary-card-output/highcontrast/1-repos-per-language.svg" alt="Top Languages" />
 
 <br/><br/>
 
@@ -251,7 +251,6 @@ Exploring Unity and C# through small game development experiments, interactive s
 <img width="100%" src="https://github-profile-trophy.vercel.app/?username=cikoo1309&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10" alt="GitHub Trophies" />
 
 </div>
-
 <!-- ================= CONTRIBUTION SNAKE ================= -->
 
 ## 06 / CONTRIBUTION ACTIVITY
