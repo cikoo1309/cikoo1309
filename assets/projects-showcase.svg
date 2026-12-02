@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 475" width="100%" height="475">
+  <style>
+    .card { fill: #080808; stroke: #222222; stroke-width: 1.5; }
+    .num { font-family: 'Courier New', monospace; font-size: 13px; fill: #737373; font-weight: 700; }
+    .name { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; fill: #FFFFFF; font-weight: 700; letter-spacing: 1.5px; }
+    .tech { font-family: 'Courier New', monospace; font-size: 12px; fill: #A3A3A3; }
+    .badge-bg { fill: #141414; stroke: #333333; stroke-width: 1; }
+    .badge-txt { font-family: 'Courier New', monospace; font-size: 11px; fill: #FFFFFF; letter-spacing: 1.5px; }
+    .dot-live { fill: #FFFFFF; animation: pulseDot 2s ease-in-out infinite; }
+
+    .p1 { opacity: 0; animation: cardFadeIn 0.7s ease-out 0.1s forwards, cardGlow 7.5s ease-in-out 0s infinite; }
+    .p2 { opacity: 0; animation: cardFadeIn 0.7s ease-out 0.25s forwards, cardGlow 7.5s ease-in-out 1.5s infinite; }
+    .p3 { opacity: 0; animation: cardFadeIn 0.7s ease-out 0.4s forwards, cardGlow 7.5s ease-in-out 3.0s infinite; }
+    .p4 { opacity: 0; animation: cardFadeIn 0.7s ease-out 0.55s forwards, cardGlow 7.5s ease-in-out 4.5s infinite; }
+    .p5 { opacity: 0; animation: cardFadeIn 0.7s ease-out 0.7s forwards, cardGlow 7.5s ease-in-out 6.0s infinite; }
+
+    @keyframes cardFadeIn {
+      0% { opacity: 0; transform: translateY(14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cardGlow {
+      0%, 100% { stroke: #222222; }
+      20% { stroke: #FFFFFF; }
+      40% { stroke: #222222; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  
+  <g>
+    <rect class="card p1" x="10" y="10" width="880" height="80" rx="10" />
+    <text x="34" y="42" class="num">001 //</text>
+    <text x="92" y="42" class="name">ENGLISH CLUB COMMUNITY</text>
+    <text x="34" y="68" class="tech">Laravel  •  Tailwind CSS  •  Alpine.js  •  MySQL</text>
+    <rect class="badge-bg" x="755" y="34" width="110" height="30" rx="6" />
+    <circle class="dot-live" cx="774" cy="49" r="3.5" />
+    <text x="786" y="53" class="badge-txt">DEPLOYED</text>
+  </g>
+
+  
+  <g>
+    <rect class="card p2" x="10" y="102" width="880" height="80" rx="10" />
+    <text x="34" y="134" class="num">002 //</text>
+    <text x="92" y="134" class="name">EVENT MANAGEMENT SYSTEM</text>
+    <text x="34" y="160" class="tech">Laravel  •  PHP  •  MySQL  •  QR Code  •  Laravel Mail</text>
+    <rect class="badge-bg" x="755" y="126" width="110" height="30" rx="6" />
+    <text x="810" y="145" text-anchor="middle" class="badge-txt">FULLSTACK</text>
+  </g>
+
+  
+  <g>
+    <rect class="card p3" x="10" y="194" width="880" height="80" rx="10" />
+    <text x="34" y="226" class="num">003 //</text>
+    <text x="92" y="226" class="name">PHARMACY MANAGEMENT SYSTEM</text>
+    <text x="34" y="252" class="tech">Laravel  •  PHP  •  MySQL  •  Bootstrap  •  DataTables</text>
+    <rect class="badge-bg" x="755" y="218" width="110" height="30" rx="6" />
+    <text x="810" y="237" text-anchor="middle" class="badge-txt">SYSTEM</text>
+  </g>
+
+  
+  <g>
+    <rect class="card p4" x="10" y="286" width="880" height="80" rx="10" />
+    <text x="34" y="318" class="num">004 //</text>
+    <text x="92" y="318" class="name">DIGITAL GUESTBOOK SYSTEMS</text>
+    <text x="34" y="344" class="tech">Laravel  •  PHP  •  MySQL  •  JavaScript</text>
+    <rect class="badge-bg" x="755" y="310" width="110" height="30" rx="6" />
+    <text x="810" y="329" text-anchor="middle" class="badge-txt">WEB APP</text>
+  </g>
+
+  
+  <g>
+    <rect class="card p5" x="10" y="378" width="880" height="80" rx="10" />
+    <text x="34" y="410" class="num">005 //</text>
+    <text x="92" y="410" class="name">UNITY GAME DEVELOPMENT</text>
+    <text x="34" y="436" class="tech">Unity 2022  •  C#  •  Interactive Visual Novel</text>
+    <rect class="badge-bg" x="755" y="402" width="110" height="30" rx="6" />
+    <text x="810" y="421" text-anchor="middle" class="badge-txt">GAME DEV</text>
+  </g>
+</svg>
