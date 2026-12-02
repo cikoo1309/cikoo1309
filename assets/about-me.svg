@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 535" width="100%" height="535">
+  <style>
+    .bg { fill: #050505; stroke: #242424; stroke-width: 1.5; }
+    .top-bar { fill: #0B0B0B; }
+    .sys-txt { font-family: 'Courier New', monospace; font-size: 11.5px; fill: #737373; letter-spacing: 2.5px; }
+    .status-txt { font-family: 'Courier New', monospace; font-size: 11px; fill: #D4D4D4; letter-spacing: 2px; }
+    .status-dot { fill: #FFFFFF; animation: blinkDot 2s ease-in-out infinite; }
+
+    .bio { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 14px; fill: #B5B5B5; opacity: 0; }
+    .bio-bold { fill: #FFFFFF; font-weight: 700; }
+    .p1 { animation: fadeSlideUp 0.7s ease-out 0.15s forwards; }
+    .p2 { animation: fadeSlideUp 0.7s ease-out 0.35s forwards; }
+    .p3 { animation: fadeSlideUp 0.7s ease-out 0.55s forwards; }
+    .p4 { animation: fadeSlideUp 0.7s ease-out 0.75s forwards; }
+
+    .bullet-row { opacity: 0; }
+    .b1 { animation: fadeSlideRight 0.6s ease-out 0.95s forwards; }
+    .b2 { animation: fadeSlideRight 0.6s ease-out 1.10s forwards; }
+    .b3 { animation: fadeSlideRight 0.6s ease-out 1.25s forwards; }
+    .b4 { animation: fadeSlideRight 0.6s ease-out 1.40s forwards; }
+    .b5 { animation: fadeSlideRight 0.6s ease-out 1.55s forwards; }
+    .b6 { animation: fadeSlideRight 0.6s ease-out 1.70s forwards; }
+
+    .bullet-txt { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13.5px; fill: #D4D4D4; }
+    .diamond { fill: #525252; transform-box: fill-box; transform-origin: center; }
+    .d1 { animation: diamondWave 3.6s ease-in-out 0.0s infinite; }
+    .d2 { animation: diamondWave 3.6s ease-in-out 0.6s infinite; }
+    .d3 { animation: diamondWave 3.6s ease-in-out 1.2s infinite; }
+    .d4 { animation: diamondWave 3.6s ease-in-out 1.8s infinite; }
+    .d5 { animation: diamondWave 3.6s ease-in-out 2.4s infinite; }
+    .d6 { animation: diamondWave 3.6s ease-in-out 3.0s infinite; }
+
+    .emblem-outer {
+      fill: none; stroke: #2E2E2E; stroke-width: 1.5; stroke-dasharray: 10 6;
+      transform-box: fill-box; transform-origin: center;
+      animation: spinSlow 18s linear infinite;
+    }
+    .emblem-inner {
+      fill: none; stroke: #8A8A8A; stroke-width: 1.2; stroke-dasharray: 32 18;
+      transform-box: fill-box; transform-origin: center;
+      animation: spinRev 11s linear infinite;
+    }
+    .emblem-wing {
+      fill: url(#wingSilver);
+      transform-box: fill-box; transform-origin: bottom right;
+      animation: wingHover 4.5s ease-in-out infinite;
+    }
+    .emblem-name {
+      font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; font-weight: 800;
+      fill: #FFFFFF; letter-spacing: 3px;
+    }
+
+    .eq-box { fill: #090909; stroke: #1E1E1E; stroke-width: 1; }
+    .eq-label { font-family: 'Courier New', monospace; font-size: 10.5px; fill: #737373; letter-spacing: 2px; }
+    .bar { fill: #FFFFFF; transform-box: fill-box; transform-origin: bottom; }
+    .bar1 { animation: eqPulse 1.8s ease-in-out 0.1s infinite; }
+    .bar2 { animation: eqPulse 2.3s ease-in-out 0.4s infinite; }
+    .bar3 { animation: eqPulse 1.6s ease-in-out 0.7s infinite; }
+    .bar4 { animation: eqPulse 2.1s ease-in-out 0.2s infinite; }
+    .bar5 { animation: eqPulse 1.9s ease-in-out 0.5s infinite; }
+    .bar6 { animation: eqPulse 2.4s ease-in-out 0.8s infinite; }
+    .bar7 { animation: eqPulse 1.7s ease-in-out 0.3s infinite; }
+
+    .scanline { fill: url(#scanBeam); animation: scanVertical 6s ease-in-out infinite; }
+    .sweep-line { fill: url(#sweepBeam); animation: sweepHoriz 4.2s ease-in-out infinite; }
+
+    .orb { fill: url(#ambientGlow); animation: floatOrb 6s ease-in-out infinite; }
+    .pt1 { fill: #FFFFFF; animation: particleRise 5.5s ease-in-out 0.2s infinite; }
+    .pt2 { fill: #A3A3A3; animation: particleRise 7.0s ease-in-out 1.4s infinite; }
+    .pt3 { fill: #FFFFFF; animation: particleRise 6.2s ease-in-out 2.6s infinite; }
+    .pt4 { fill: #737373; animation: particleRise 8.0s ease-in-out 3.5s infinite; }
+
+    .quote-card {
+      fill: #0A0A0A; stroke: #2A2A2A; stroke-width: 1.2;
+      animation: quoteBorder 5s ease-in-out infinite;
+    }
+    .quote-accent { fill: #FFFFFF; animation: blinkDot 3.5s ease-in-out infinite; }
+    .quote-txt {
+      font-family: 'Courier New', monospace; font-size: 13.5px; font-style: italic;
+      fill: #F5F5F5; letter-spacing: 0.8px;
+      animation: quoteBreathe 4.5s ease-in-out infinite;
+    }
+
+    @keyframes fadeSlideUp {
+      0% { opacity: 0; transform: translateY(12px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeSlideRight {
+      0% { opacity: 0; transform: translateX(-14px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes diamondWave {
+      0%, 100% { fill: #404040; transform: scale(1); }
+      35% { fill: #FFFFFF; transform: scale(1.45); }
+      70% { fill: #404040; transform: scale(1); }
+    }
+    @keyframes spinSlow { 100% { transform: rotate(360deg); } }
+    @keyframes spinRev { 100% { transform: rotate(-360deg); } }
+    @keyframes wingHover {
+      0%, 100% { transform: rotate(0deg) translateY(0px); }
+      50% { transform: rotate(-4deg) translateY(-4px); }
+    }
+    @keyframes eqPulse {
+      0%, 100% { transform: scaleY(0.25); opacity: 0.3; }
+      50% { transform: scaleY(1); opacity: 0.95; }
+    }
+    @keyframes scanVertical {
+      0% { transform: translateY(42px); opacity: 0; }
+      15% { opacity: 0.85; }
+      85% { opacity: 0.85; }
+      100% { transform: translateY(515px); opacity: 0; }
+    }
+    @keyframes sweepHoriz {
+      0% { transform: translateX(-180px); opacity: 0; }
+      50% { opacity: 1; }
+      100% { transform: translateX(900px); opacity: 0; }
+    }
+    @keyframes floatOrb {
+      0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.3; }
+      50% { transform: translate(-15px, -12px) scale(1.1); opacity: 0.6; }
+    }
+    @keyframes particleRise {
+      0% { transform: translateY(25px) rotate(0deg); opacity: 0; }
+      50% { opacity: 0.85; }
+      100% { transform: translateY(-45px) rotate(45deg); opacity: 0; }
+    }
+    @keyframes blinkDot {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    @keyframes quoteBorder {
+      0%, 100% { stroke: #222222; }
+      50% { stroke: #737373; }
+    }
+    @keyframes quoteBreathe {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <defs>
+    <radialGradient id="ambientGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.3" />
+      <stop offset="65%" stop-color="#404040" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="wingSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#404040" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sweepBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect class="bg" x="1" y="1" width="898" height="533" rx="14" />
+  <path class="top-bar" d="M 14 1 H 886 A 13 13 0 0 1 899 14 V 40 H 1 V 14 A 13 13 0 0 1 14 1 Z" />
+  <line x1="1" y1="40" x2="899" y2="40" stroke="#222222" stroke-width="1" />
+
+  
+  <text x="26" y="25" class="sys-txt">IDENTITY.LOG // 01_ABOUT_ME</text>
+  <circle class="status-dot" cx="732" cy="21" r="4" />
+  <text x="744" y="25" class="status-txt">ACTIVE // ID</text>
+
+  
+  <circle class="orb" cx="780" cy="145" r="130" />
+  <polygon class="pt1" points="620,180 628,176 624,185" />
+  <polygon class="pt2" points="850,220 858,216 854,225" />
+  <polygon class="pt3" points="510,360 518,356 514,365" />
+  <polygon class="pt4" points="835,410 843,406 839,415" />
+
+  
+  <rect class="scanline" x="2" y="0" width="896" height="2" />
+
+  
+  <g>
+    <circle class="emblem-outer" cx="790" cy="142" r="62" />
+    <circle class="emblem-inner" cx="790" cy="142" r="44" />
+    <polygon class="emblem-wing" points="785,136 726,86 758,116 736,110 772,132" />
+    <text x="790" y="148" text-anchor="middle" class="emblem-name">CIKO</text>
+  </g>
+
+  
+  <text x="32" y="76" class="bio p1">
+    Hello! I'm <tspan class="bio-bold">Ciko</tspan>, a software development student from Indonesia.
+  </text>
+
+  <g class="bio p2">
+    <text x="32" y="108">I'm passionate about building digital products, exploring programming</text>
+    <text x="32" y="128">technologies, and transforming ideas into functional applications.</text>
+  </g>
+
+  <g class="bio p3">
+    <text x="32" y="160">My primary focus is web development, especially backend systems</text>
+    <text x="32" y="180">and modern web applications using <tspan class="bio-bold">Laravel</tspan> and <tspan class="bio-bold">PHP</tspan>.</text>
+  </g>
+
+  <g class="bio p4">
+    <text x="32" y="212">Outside web development, I also enjoy exploring game development,</text>
+    <text x="32" y="232">artificial intelligence, and other areas of technology.</text>
+  </g>
+
+  
+  <line x1="32" y1="254" x2="868" y2="254" stroke="#1E1E1E" stroke-width="1" />
+  <rect class="sweep-line" x="32" y="253" width="160" height="2" />
+
+  
+  <g class="bullet-row b1">
+    <polygon class="diamond d1" points="40,277 45,282 40,287 35,282" />
+    <text x="58" y="286" class="bullet-txt">Currently focusing on Web Development.</text>
+  </g>
+
+  <g class="bullet-row b2">
+    <polygon class="diamond d2" points="40,305 45,310 40,315 35,310" />
+    <text x="58" y="314" class="bullet-txt">Exploring Laravel and backend engineering.</text>
+  </g>
+
+  <g class="bullet-row b3">
+    <polygon class="diamond d3" points="40,333 45,338 40,343 35,338" />
+    <text x="58" y="342" class="bullet-txt">Interested in modern frontend development.</text>
+  </g>
+
+  <g class="bullet-row b4">
+    <polygon class="diamond d4" points="40,361 45,366 40,371 35,366" />
+    <text x="58" y="370" class="bullet-txt">Exploring Unity and C#.</text>
+  </g>
+
+  <g class="bullet-row b5">
+    <polygon class="diamond d5" points="40,389 45,394 40,399 35,394" />
+    <text x="58" y="398" class="bullet-txt">Experimenting with AI tools and Python.</text>
+  </g>
+
+  <g class="bullet-row b6">
+    <polygon class="diamond d6" points="40,417 45,422 40,427 35,422" />
+    <text x="58" y="426" class="bullet-txt">Continuously improving through practical projects.</text>
+  </g>
+
+  
+  <g>
+    <rect class="eq-box" x="595" y="274" width="273" height="154" rx="10" />
+    <text x="615" y="298" class="eq-label">DEV.SIGNAL // PULSE</text>
+    <line x1="615" y1="308" x2="848" y2="308" stroke="#1C1C1C" stroke-width="1" />
+
+    <rect class="bar bar1" x="625" y="324" width="16" height="82" rx="3" />
+    <rect class="bar bar2" x="657" y="324" width="16" height="82" rx="3" />
+    <rect class="bar bar3" x="689" y="324" width="16" height="82" rx="3" />
+    <rect class="bar bar4" x="721" y="324" width="16" height="82" rx="3" />
+    <rect class="bar bar5" x="753" y="324" width="16" height="82" rx="3" />
+    <rect class="bar bar6" x="785" y="324" width="16" height="82" rx="3" />
+    <rect class="bar bar7" x="817" y="324" width="16" height="82" rx="3" />
+  </g>
+
+  
+  <g>
+    <rect class="quote-card" x="32" y="452" width="836" height="58" rx="10" />
+    <rect class="quote-accent" x="32" y="452" width="4" height="58" rx="2" />
+    <text x="450" y="486" text-anchor="middle" class="quote-txt">
+      "One step at a time. One line at a time. One creation at a time."
+    </text>
+  </g>
+</svg>
