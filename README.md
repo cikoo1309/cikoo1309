@@ -42,7 +42,7 @@ alt="Profile Views"
 <!-- Upload your GIF to assets/sephiroth-monochrome.gif -->
 
 <img
-src="./assets/sephiroth-monochrome.gif"
+src="https://raw.githubusercontent.com/cikoo1309/cikoo1309/main/assets/sephiroth-monochrome.gif"
 width="85%"
 alt="Sephiroth Monochrome GIF"
 />
