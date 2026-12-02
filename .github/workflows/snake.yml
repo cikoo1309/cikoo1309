@@ -1,5 +1,5 @@
 
-name: Generate Contribution Snake
+name: Generate Monochrome Contribution Snake
 
 on:
   schedule:
@@ -19,13 +19,11 @@ jobs:
         with:
           github_user_name: cikoo1309
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23FFFFFF&color_dots=%23141414,%23333333,%23666666,%23A0A0A0,%23FFFFFF
 
-      - name: Deploy to Output Branch
-        uses: crazy-max/ghaction-github-pages@v4
+      - name: Deploy Snake
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
