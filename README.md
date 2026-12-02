@@ -225,15 +225,13 @@ Exploring Unity and C# through small game development experiments, interactive s
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cikoo1309&bg_color=050505&color=D4D4D4&line=FFFFFF&point=FFFFFF&area=true&area_color=333333&hide_border=true" width="100%" alt="Activity Graph" />
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Activity Graph" />
 
 <br/><br/>
 
 <img src="https://raw.githubusercontent.com/cikoo1309/cikoo1309/output/github-contribution-grid-snake.svg" width="100%" alt="Monochrome Contribution Snake" />
 
 </div>
-
-<br/>
 
 <img src="assets/divider.svg" width="100%" alt="Animated Divider" />
 
